@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <!-- 适配手机屏幕，确保微信内显示正常 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>国学+乒乓球智能训练平台</title>
+    <style>
+        /* 美化加载页面，避免空白 */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: "Microsoft YaHei", 微软雅黑, sans-serif;
+            background-color: #f8f9fa;
+        }
+        .loading-container {
+            width: 100%;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .loading-text {
+            font-size: 18px;
+            color: #333;
+            margin-bottom: 20px;
+        }
+        .loading-dot {
+            font-size: 24px;
+            animation: blink 1.5s infinite;
+        }
+        @keyframes blink {
+            0%, 100% { opacity: 0; }
+            50% { opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+    <div class="loading-container">
+        <div class="loading-text">正在加载智能训练平台原型</div>
+        <div class="loading-dot">...</div>
+    </div>
+
+    <script>
+        // 页面加载完成后自动跳转到墨刀原型首页（保留完整交互）
+        window.onload = function() {
+            setTimeout(() => {
+                window.location.href = "https://modao.cc/proto/tIpL8Tbat8mx9sIQne7nNQ/sharing?view_mode=device&screen=skf43m27UYgffTE6BCwXgt&canvasId=rcVBZ2hoLsvZinqR&auto_redirect=true";
+            }, 500); // 短暂延迟，避免跳转太快导致微信拦截
+        };
+
+        // 防止跳转失败，添加手动跳转按钮（备用）
+        setTimeout(() => {
+            const container = document.querySelector('.loading-container');
+            container.innerHTML = `
+                <div class="loading-text">加载完成，点击下方按钮进入原型</div>
+                <button style="padding: 10px 20px; font-size: 16px; background: #007bff; color: white; border: none; border-radius: 4px; cursor: pointer;" onclick="window.location.href='https://modao.cc/proto/tIpL8Tbat8mx9sIQne7nNQ/sharing?view_mode=device&screen=skf43m27UYgffTE6BCwXgt&canvasId=rcVBZ2hoLsvZinqR&auto_redirect=true'">
+                    进入原型
+                </button>
+            `;
+        }, 3000);
+    </script>
+</body>
+</html>
